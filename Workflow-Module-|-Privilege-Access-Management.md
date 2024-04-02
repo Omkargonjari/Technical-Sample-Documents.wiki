@@ -42,11 +42,10 @@ Follow the below steps to configure new application:
 ![image-20230508-095954](https://github.com/Omkargonjari/Technical-Sample-Documents/assets/159907038/87cc2ff2-fd2a-440b-9660-cd75b9533543)
 
 2. Application Registration popup is displayed on the screen:
-
 ![image-20230508-073010](https://github.com/Omkargonjari/Technical-Sample-Documents/assets/159907038/68492c5b-1755-4d5b-b040-02b125818707)
 
 3. Refer to the below table to understand the fields present in Application Registration:
 
 Field Name | Description
 :---|:---
-Company Name | This field is where the user enters the name of the organization they are configuring the application for. *_NOTE:_* This information is important because it helps to differentiate between multiple applications or instances within the same company.
+Company Name | This field is where the user enters the name of the organization they are configuring the application for. *_NOTE:_ This information is important because it helps to differentiate between multiple applications or instances within the same company.*
